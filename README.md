@@ -36,6 +36,7 @@ permissions:
   pull-requests: write
   repository-projects: read
   actions: read
+  statuses: read
 
 jobs:
   add-pr-report-as-comment:
